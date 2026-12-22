@@ -26,7 +26,7 @@ When the program starts, it displays a numbered menu. Pick a dataset and the lab
 3. Encode categorical features.
 4. Split the data into **80% training** and **20% testing**.
 5. Train **Logistic Regression** and **Gaussian Naive Bayes**.
-6. Compare Accuracy, Balanced Accuracy, Precision, Recall, F1 Score, and Confusion Matrix.
+6. Compare Accuracy, Confusion Matrix, and Classification Report.
 
 ## Main Example: Student Classification
 
@@ -70,17 +70,17 @@ Both models reach 94% accuracy, but they make different mistakes. Logistic Regre
 | Dataset | Logistic Regression | Gaussian Naive Bayes | Higher Accuracy |
 |---|---:|---:|---|
 | Student Classification | 94.00% | 94.00% | Tie |
-| Bank Marketing | 82.36% | 73.00% | Logistic Regression |
+| Bank Marketing | 82.13% | 73.13% | Logistic Regression |
 | Banknote Authentication | 97.82% | 81.09% | Logistic Regression |
-| Breast Cancer | 95.61% | 93.86% | Logistic Regression |
+| Breast Cancer | 96.49% | 93.86% | Logistic Regression |
 | Diabetes | 73.38% | 74.03% | Gaussian Naive Bayes |
-| Glass Identification | 72.09% | 48.84% | Logistic Regression |
+| Glass Identification | 74.42% | 48.84% | Logistic Regression |
 | Online Shopper Behavior | 93.00% | 91.00% | Logistic Regression |
 | Raisin | 83.33% | 81.11% | Logistic Regression |
 | Seeds | 90.48% | 85.71% | Logistic Regression |
 | Wine | 97.22% | 100.00% | Gaussian Naive Bayes |
 
-Results use an 80/20 split with `random_state=45`. Accuracy alone does not tell the whole story, especially for imbalanced or multi-class datasets, so the program also reports macro Precision, Recall, F1 Score, Balanced Accuracy, and the Confusion Matrix.
+Results use an 80/20 split with `random_state=45`. Accuracy alone does not tell the whole story, especially for imbalanced or multi-class datasets, so the program also prints a Confusion Matrix and Classification Report with Precision, Recall, and F1 Score.
 
 ## How to Run
 
@@ -101,12 +101,10 @@ python classifier_lab.py
 Or select a dataset directly by number or key:
 
 ```bash
-python classifier_lab.py --dataset 1
-python classifier_lab.py --dataset student
-python classifier_lab.py --dataset wine
+python classifier_lab.py 1
 ```
 
-Evaluate all ten datasets and save CSV/JSON results:
+Evaluate all ten datasets:
 
 ```bash
 python classifier_lab.py --all
