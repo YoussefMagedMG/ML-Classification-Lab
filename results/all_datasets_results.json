@@ -1,0 +1,616 @@
+[
+  {
+    "dataset": "Student Classification",
+    "key": "student",
+    "rows": 500,
+    "features": 6,
+    "classes": [
+      "Fail",
+      "Pass"
+    ],
+    "train_rows": 400,
+    "test_rows": 100,
+    "models": {
+      "Logistic Regression": {
+        "accuracy": 0.94,
+        "balanced_accuracy": 0.8824,
+        "precision_macro": 0.9171,
+        "recall_macro": 0.8824,
+        "f1_macro": 0.8984,
+        "confusion_matrix": [
+          [
+            79,
+            2
+          ],
+          [
+            4,
+            15
+          ]
+        ],
+        "classification_report": "              precision    recall  f1-score   support\n\n        Fail       0.95      0.98      0.96        81\n        Pass       0.88      0.79      0.83        19\n\n    accuracy                           0.94       100\n   macro avg       0.92      0.88      0.90       100\nweighted avg       0.94      0.94      0.94       100\n"
+      },
+      "Gaussian Naive Bayes": {
+        "accuracy": 0.94,
+        "balanced_accuracy": 0.8421,
+        "precision_macro": 0.9655,
+        "recall_macro": 0.8421,
+        "f1_macro": 0.8884,
+        "confusion_matrix": [
+          [
+            81,
+            0
+          ],
+          [
+            6,
+            13
+          ]
+        ],
+        "classification_report": "              precision    recall  f1-score   support\n\n        Fail       0.93      1.00      0.96        81\n        Pass       1.00      0.68      0.81        19\n\n    accuracy                           0.94       100\n   macro avg       0.97      0.84      0.89       100\nweighted avg       0.94      0.94      0.94       100\n"
+      }
+    }
+  },
+  {
+    "dataset": "Bank Marketing",
+    "key": "bank",
+    "rows": 11162,
+    "features": 16,
+    "classes": [
+      "no",
+      "yes"
+    ],
+    "train_rows": 8929,
+    "test_rows": 2233,
+    "models": {
+      "Logistic Regression": {
+        "accuracy": 0.8236,
+        "balanced_accuracy": 0.8221,
+        "precision_macro": 0.8241,
+        "recall_macro": 0.8221,
+        "f1_macro": 0.8227,
+        "confusion_matrix": [
+          [
+            997,
+            173
+          ],
+          [
+            221,
+            842
+          ]
+        ],
+        "classification_report": "              precision    recall  f1-score   support\n\n          no       0.82      0.85      0.84      1170\n         yes       0.83      0.79      0.81      1063\n\n    accuracy                           0.82      2233\n   macro avg       0.82      0.82      0.82      2233\nweighted avg       0.82      0.82      0.82      2233\n"
+      },
+      "Gaussian Naive Bayes": {
+        "accuracy": 0.73,
+        "balanced_accuracy": 0.7243,
+        "precision_macro": 0.7398,
+        "recall_macro": 0.7243,
+        "f1_macro": 0.7235,
+        "confusion_matrix": [
+          [
+            986,
+            184
+          ],
+          [
+            419,
+            644
+          ]
+        ],
+        "classification_report": "              precision    recall  f1-score   support\n\n          no       0.70      0.84      0.77      1170\n         yes       0.78      0.61      0.68      1063\n\n    accuracy                           0.73      2233\n   macro avg       0.74      0.72      0.72      2233\nweighted avg       0.74      0.73      0.73      2233\n"
+      }
+    }
+  },
+  {
+    "dataset": "Banknote Authentication",
+    "key": "banknote",
+    "rows": 1372,
+    "features": 4,
+    "classes": [
+      "0",
+      "1"
+    ],
+    "train_rows": 1097,
+    "test_rows": 275,
+    "models": {
+      "Logistic Regression": {
+        "accuracy": 0.9782,
+        "balanced_accuracy": 0.9806,
+        "precision_macro": 0.9739,
+        "recall_macro": 0.9806,
+        "f1_macro": 0.977,
+        "confusion_matrix": [
+          [
+            166,
+            5
+          ],
+          [
+            1,
+            103
+          ]
+        ],
+        "classification_report": "              precision    recall  f1-score   support\n\n           0       0.99      0.97      0.98       171\n           1       0.95      0.99      0.97       104\n\n    accuracy                           0.98       275\n   macro avg       0.97      0.98      0.98       275\nweighted avg       0.98      0.98      0.98       275\n"
+      },
+      "Gaussian Naive Bayes": {
+        "accuracy": 0.8109,
+        "balanced_accuracy": 0.799,
+        "precision_macro": 0.799,
+        "recall_macro": 0.799,
+        "f1_macro": 0.799,
+        "confusion_matrix": [
+          [
+            145,
+            26
+          ],
+          [
+            26,
+            78
+          ]
+        ],
+        "classification_report": "              precision    recall  f1-score   support\n\n           0       0.85      0.85      0.85       171\n           1       0.75      0.75      0.75       104\n\n    accuracy                           0.81       275\n   macro avg       0.80      0.80      0.80       275\nweighted avg       0.81      0.81      0.81       275\n"
+      }
+    }
+  },
+  {
+    "dataset": "Breast Cancer",
+    "key": "cancer",
+    "rows": 569,
+    "features": 30,
+    "classes": [
+      "B",
+      "M"
+    ],
+    "train_rows": 455,
+    "test_rows": 114,
+    "models": {
+      "Logistic Regression": {
+        "accuracy": 0.9561,
+        "balanced_accuracy": 0.9454,
+        "precision_macro": 0.9605,
+        "recall_macro": 0.9454,
+        "f1_macro": 0.9521,
+        "confusion_matrix": [
+          [
+            71,
+            1
+          ],
+          [
+            4,
+            38
+          ]
+        ],
+        "classification_report": "              precision    recall  f1-score   support\n\n           B       0.95      0.99      0.97        72\n           M       0.97      0.90      0.94        42\n\n    accuracy                           0.96       114\n   macro avg       0.96      0.95      0.95       114\nweighted avg       0.96      0.96      0.96       114\n"
+      },
+      "Gaussian Naive Bayes": {
+        "accuracy": 0.9386,
+        "balanced_accuracy": 0.9216,
+        "precision_macro": 0.9475,
+        "recall_macro": 0.9216,
+        "f1_macro": 0.9322,
+        "confusion_matrix": [
+          [
+            71,
+            1
+          ],
+          [
+            6,
+            36
+          ]
+        ],
+        "classification_report": "              precision    recall  f1-score   support\n\n           B       0.92      0.99      0.95        72\n           M       0.97      0.86      0.91        42\n\n    accuracy                           0.94       114\n   macro avg       0.95      0.92      0.93       114\nweighted avg       0.94      0.94      0.94       114\n"
+      }
+    }
+  },
+  {
+    "dataset": "Diabetes",
+    "key": "diabetes",
+    "rows": 768,
+    "features": 8,
+    "classes": [
+      "0",
+      "1"
+    ],
+    "train_rows": 614,
+    "test_rows": 154,
+    "models": {
+      "Logistic Regression": {
+        "accuracy": 0.7338,
+        "balanced_accuracy": 0.6783,
+        "precision_macro": 0.6942,
+        "recall_macro": 0.6783,
+        "f1_macro": 0.6842,
+        "confusion_matrix": [
+          [
+            87,
+            17
+          ],
+          [
+            24,
+            26
+          ]
+        ],
+        "classification_report": "              precision    recall  f1-score   support\n\n           0       0.78      0.84      0.81       104\n           1       0.60      0.52      0.56        50\n\n    accuracy                           0.73       154\n   macro avg       0.69      0.68      0.68       154\nweighted avg       0.73      0.73      0.73       154\n"
+      },
+      "Gaussian Naive Bayes": {
+        "accuracy": 0.7403,
+        "balanced_accuracy": 0.7038,
+        "precision_macro": 0.7038,
+        "recall_macro": 0.7038,
+        "f1_macro": 0.7038,
+        "confusion_matrix": [
+          [
+            84,
+            20
+          ],
+          [
+            20,
+            30
+          ]
+        ],
+        "classification_report": "              precision    recall  f1-score   support\n\n           0       0.81      0.81      0.81       104\n           1       0.60      0.60      0.60        50\n\n    accuracy                           0.74       154\n   macro avg       0.70      0.70      0.70       154\nweighted avg       0.74      0.74      0.74       154\n"
+      }
+    }
+  },
+  {
+    "dataset": "Glass Identification",
+    "key": "glass",
+    "rows": 214,
+    "features": 9,
+    "classes": [
+      "1",
+      "2",
+      "3",
+      "5",
+      "6",
+      "7"
+    ],
+    "train_rows": 171,
+    "test_rows": 43,
+    "models": {
+      "Logistic Regression": {
+        "accuracy": 0.7209,
+        "balanced_accuracy": 0.5495,
+        "precision_macro": 0.4857,
+        "recall_macro": 0.5495,
+        "f1_macro": 0.5002,
+        "confusion_matrix": [
+          [
+            10,
+            3,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            3,
+            14,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            1,
+            0,
+            6
+          ]
+        ],
+        "classification_report": "              precision    recall  f1-score   support\n\n           1       0.71      0.77      0.74        13\n           2       0.70      0.78      0.74        18\n           3       0.00      0.00      0.00         2\n           5       0.00      0.00      0.00         1\n           6       0.50      1.00      0.67         1\n           7       1.00      0.75      0.86         8\n\n    accuracy                           0.72        43\n   macro avg       0.49      0.55      0.50        43\nweighted avg       0.71      0.72      0.71        43\n"
+      },
+      "Gaussian Naive Bayes": {
+        "accuracy": 0.4884,
+        "balanced_accuracy": 0.531,
+        "precision_macro": 0.432,
+        "recall_macro": 0.531,
+        "f1_macro": 0.4281,
+        "confusion_matrix": [
+          [
+            10,
+            0,
+            3,
+            0,
+            0,
+            0
+          ],
+          [
+            12,
+            3,
+            1,
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            1,
+            0,
+            6
+          ]
+        ],
+        "classification_report": "              precision    recall  f1-score   support\n\n           1       0.43      0.77      0.56        13\n           2       0.60      0.17      0.26        18\n           3       0.20      0.50      0.29         2\n           5       0.00      0.00      0.00         1\n           6       0.50      1.00      0.67         1\n           7       0.86      0.75      0.80         8\n\n    accuracy                           0.49        43\n   macro avg       0.43      0.53      0.43        43\nweighted avg       0.56      0.49      0.45        43\n"
+      }
+    }
+  },
+  {
+    "dataset": "Online Shopper Behavior",
+    "key": "online_shopper",
+    "rows": 500,
+    "features": 6,
+    "classes": [
+      "Buyer",
+      "NonBuyer"
+    ],
+    "train_rows": 400,
+    "test_rows": 100,
+    "models": {
+      "Logistic Regression": {
+        "accuracy": 0.93,
+        "balanced_accuracy": 0.8779,
+        "precision_macro": 0.9382,
+        "recall_macro": 0.8779,
+        "f1_macro": 0.9027,
+        "confusion_matrix": [
+          [
+            73,
+            1
+          ],
+          [
+            6,
+            20
+          ]
+        ],
+        "classification_report": "              precision    recall  f1-score   support\n\n       Buyer       0.92      0.99      0.95        74\n    NonBuyer       0.95      0.77      0.85        26\n\n    accuracy                           0.93       100\n   macro avg       0.94      0.88      0.90       100\nweighted avg       0.93      0.93      0.93       100\n"
+      },
+      "Gaussian Naive Bayes": {
+        "accuracy": 0.91,
+        "balanced_accuracy": 0.8394,
+        "precision_macro": 0.9243,
+        "recall_macro": 0.8394,
+        "f1_macro": 0.871,
+        "confusion_matrix": [
+          [
+            73,
+            1
+          ],
+          [
+            8,
+            18
+          ]
+        ],
+        "classification_report": "              precision    recall  f1-score   support\n\n       Buyer       0.90      0.99      0.94        74\n    NonBuyer       0.95      0.69      0.80        26\n\n    accuracy                           0.91       100\n   macro avg       0.92      0.84      0.87       100\nweighted avg       0.91      0.91      0.91       100\n"
+      }
+    }
+  },
+  {
+    "dataset": "Raisin",
+    "key": "raisin",
+    "rows": 900,
+    "features": 7,
+    "classes": [
+      "Besni",
+      "Kecimen"
+    ],
+    "train_rows": 720,
+    "test_rows": 180,
+    "models": {
+      "Logistic Regression": {
+        "accuracy": 0.8333,
+        "balanced_accuracy": 0.8328,
+        "precision_macro": 0.8334,
+        "recall_macro": 0.8328,
+        "f1_macro": 0.833,
+        "confusion_matrix": [
+          [
+            79,
+            14
+          ],
+          [
+            16,
+            71
+          ]
+        ],
+        "classification_report": "              precision    recall  f1-score   support\n\n       Besni       0.83      0.85      0.84        93\n     Kecimen       0.84      0.82      0.83        87\n\n    accuracy                           0.83       180\n   macro avg       0.83      0.83      0.83       180\nweighted avg       0.83      0.83      0.83       180\n"
+      },
+      "Gaussian Naive Bayes": {
+        "accuracy": 0.8111,
+        "balanced_accuracy": 0.8139,
+        "precision_macro": 0.8202,
+        "recall_macro": 0.8139,
+        "f1_macro": 0.8105,
+        "confusion_matrix": [
+          [
+            68,
+            25
+          ],
+          [
+            9,
+            78
+          ]
+        ],
+        "classification_report": "              precision    recall  f1-score   support\n\n       Besni       0.88      0.73      0.80        93\n     Kecimen       0.76      0.90      0.82        87\n\n    accuracy                           0.81       180\n   macro avg       0.82      0.81      0.81       180\nweighted avg       0.82      0.81      0.81       180\n"
+      }
+    }
+  },
+  {
+    "dataset": "Seeds",
+    "key": "seeds",
+    "rows": 210,
+    "features": 7,
+    "classes": [
+      "1",
+      "2",
+      "3"
+    ],
+    "train_rows": 168,
+    "test_rows": 42,
+    "models": {
+      "Logistic Regression": {
+        "accuracy": 0.9048,
+        "balanced_accuracy": 0.9077,
+        "precision_macro": 0.9056,
+        "recall_macro": 0.9077,
+        "f1_macro": 0.9009,
+        "confusion_matrix": [
+          [
+            11,
+            0,
+            3
+          ],
+          [
+            1,
+            15,
+            0
+          ],
+          [
+            0,
+            0,
+            12
+          ]
+        ],
+        "classification_report": "              precision    recall  f1-score   support\n\n           1       0.92      0.79      0.85        14\n           2       1.00      0.94      0.97        16\n           3       0.80      1.00      0.89        12\n\n    accuracy                           0.90        42\n   macro avg       0.91      0.91      0.90        42\nweighted avg       0.92      0.90      0.90        42\n"
+      },
+      "Gaussian Naive Bayes": {
+        "accuracy": 0.8571,
+        "balanced_accuracy": 0.8522,
+        "precision_macro": 0.8516,
+        "recall_macro": 0.8522,
+        "f1_macro": 0.8512,
+        "confusion_matrix": [
+          [
+            11,
+            0,
+            3
+          ],
+          [
+            1,
+            15,
+            0
+          ],
+          [
+            2,
+            0,
+            10
+          ]
+        ],
+        "classification_report": "              precision    recall  f1-score   support\n\n           1       0.79      0.79      0.79        14\n           2       1.00      0.94      0.97        16\n           3       0.77      0.83      0.80        12\n\n    accuracy                           0.86        42\n   macro avg       0.85      0.85      0.85        42\nweighted avg       0.86      0.86      0.86        42\n"
+      }
+    }
+  },
+  {
+    "dataset": "Wine",
+    "key": "wine",
+    "rows": 178,
+    "features": 13,
+    "classes": [
+      "1",
+      "2",
+      "3"
+    ],
+    "train_rows": 142,
+    "test_rows": 36,
+    "models": {
+      "Logistic Regression": {
+        "accuracy": 0.9722,
+        "balanced_accuracy": 0.9722,
+        "precision_macro": 0.9804,
+        "recall_macro": 0.9722,
+        "f1_macro": 0.9754,
+        "confusion_matrix": [
+          [
+            8,
+            0,
+            0
+          ],
+          [
+            0,
+            11,
+            1
+          ],
+          [
+            0,
+            0,
+            16
+          ]
+        ],
+        "classification_report": "              precision    recall  f1-score   support\n\n           1       1.00      1.00      1.00         8\n           2       1.00      0.92      0.96        12\n           3       0.94      1.00      0.97        16\n\n    accuracy                           0.97        36\n   macro avg       0.98      0.97      0.98        36\nweighted avg       0.97      0.97      0.97        36\n"
+      },
+      "Gaussian Naive Bayes": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "precision_macro": 1.0,
+        "recall_macro": 1.0,
+        "f1_macro": 1.0,
+        "confusion_matrix": [
+          [
+            8,
+            0,
+            0
+          ],
+          [
+            0,
+            12,
+            0
+          ],
+          [
+            0,
+            0,
+            16
+          ]
+        ],
+        "classification_report": "              precision    recall  f1-score   support\n\n           1       1.00      1.00      1.00         8\n           2       1.00      1.00      1.00        12\n           3       1.00      1.00      1.00        16\n\n    accuracy                           1.00        36\n   macro avg       1.00      1.00      1.00        36\nweighted avg       1.00      1.00      1.00        36\n"
+      }
+    }
+  }
+]

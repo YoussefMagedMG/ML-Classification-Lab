@@ -1,0 +1,21 @@
+dataset,model,accuracy,balanced_accuracy,precision_macro,recall_macro,f1_macro
+Student Classification,Logistic Regression,0.94,0.8824,0.9171,0.8824,0.8984
+Student Classification,Gaussian Naive Bayes,0.94,0.8421,0.9655,0.8421,0.8884
+Bank Marketing,Logistic Regression,0.8236,0.8221,0.8241,0.8221,0.8227
+Bank Marketing,Gaussian Naive Bayes,0.73,0.7243,0.7398,0.7243,0.7235
+Banknote Authentication,Logistic Regression,0.9782,0.9806,0.9739,0.9806,0.977
+Banknote Authentication,Gaussian Naive Bayes,0.8109,0.799,0.799,0.799,0.799
+Breast Cancer,Logistic Regression,0.9561,0.9454,0.9605,0.9454,0.9521
+Breast Cancer,Gaussian Naive Bayes,0.9386,0.9216,0.9475,0.9216,0.9322
+Diabetes,Logistic Regression,0.7338,0.6783,0.6942,0.6783,0.6842
+Diabetes,Gaussian Naive Bayes,0.7403,0.7038,0.7038,0.7038,0.7038
+Glass Identification,Logistic Regression,0.7209,0.5495,0.4857,0.5495,0.5002
+Glass Identification,Gaussian Naive Bayes,0.4884,0.531,0.432,0.531,0.4281
+Online Shopper Behavior,Logistic Regression,0.93,0.8779,0.9382,0.8779,0.9027
+Online Shopper Behavior,Gaussian Naive Bayes,0.91,0.8394,0.9243,0.8394,0.871
+Raisin,Logistic Regression,0.8333,0.8328,0.8334,0.8328,0.833
+Raisin,Gaussian Naive Bayes,0.8111,0.8139,0.8202,0.8139,0.8105
+Seeds,Logistic Regression,0.9048,0.9077,0.9056,0.9077,0.9009
+Seeds,Gaussian Naive Bayes,0.8571,0.8522,0.8516,0.8522,0.8512
+Wine,Logistic Regression,0.9722,0.9722,0.9804,0.9722,0.9754
+Wine,Gaussian Naive Bayes,1.0,1.0,1.0,1.0,1.0
